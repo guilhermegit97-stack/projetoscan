@@ -1,0 +1,34 @@
+name: Gerar T200
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [T200.swift, T200.xcodeproj/project.pbxproj, .github/workflows/t200.yml]
+permissions:
+  contents: read
+jobs:
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compilar para iPhone
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -project T200.xcodeproj -target T200 -configuration Release -sdk iphoneos ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CONFIGURATION_BUILD_DIR="$PWD/output" build
+          test -x output/T200.app/T200
+          plutil -lint output/T200.app/Info.plist
+          /usr/libexec/PlistBuddy -c "Print :NSBluetoothAlwaysUsageDescription" output/T200.app/Info.plist
+          mkdir Payload
+          cp -R output/T200.app Payload/
+          zip -qr T200.ipa Payload
+          unzip -t T200.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T200-XR
+          path: T200.ipa
+          retention-days: 3
+          if-no-files-found: error
