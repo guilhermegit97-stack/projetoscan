@@ -1,0 +1,33 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  11AA00000000000000000001 = {isa = PBXProject; buildConfigurationList = 11AA00000000000000000002; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base,); mainGroup = 11AA00000000000000000003; productRefGroup = 11AA00000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (11AA00000000000000000005,); };
+  11AA00000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (11AA00000000000000000006,11AA00000000000000000007,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+  11AA00000000000000000003 = {isa = PBXGroup; children = (11AA00000000000000000008,11AA00000000000000000004,); sourceTree = "<group>";};
+  11AA00000000000000000004 = {isa = PBXGroup; children = (11AA00000000000000000009,); name = Products; sourceTree = "<group>";};
+  11AA00000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = 11AA00000000000000000010; buildPhases = (11AA00000000000000000011,11AA00000000000000000012,11AA00000000000000000013,); buildRules = (); dependencies = (); name = T200; productName = T200; productReference = 11AA00000000000000000009; productType = "com.apple.product-type.application";};
+  11AA00000000000000000006 = {isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug;};
+  11AA00000000000000000007 = {isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0;}; name = Release;};
+  11AA00000000000000000008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = T200.swift; sourceTree = "<group>";};
+  11AA00000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = T200.app; sourceTree = BUILT_PRODUCTS_DIR;};
+  11AA00000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (11AA00000000000000000014,11AA00000000000000000015,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+  11AA00000000000000000011 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (11AA00000000000000000016,); runOnlyForDeploymentPostprocessing = 0;};
+  11AA00000000000000000012 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+  11AA00000000000000000013 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+  11AA00000000000000000016 = {isa = PBXBuildFile; fileRef = 11AA00000000000000000008;};
+  11AA00000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {
+   CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Ler o adaptador OBD Bluetooth LE selecionado no seu veículo.";
+   INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+   INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+   MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; PRODUCT_BUNDLE_IDENTIFIER = br.local.fastback.t200reader; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = 1; }; name = Debug;};
+  11AA00000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {
+   CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Ler o adaptador OBD Bluetooth LE selecionado no seu veículo.";
+   INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+   INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+   MARKETING_VERSION = 1.0; CURRENT_PROJECT_VERSION = 1; PRODUCT_BUNDLE_IDENTIFIER = br.local.fastback.t200reader; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY = 1; }; name = Release;};
+ };
+ rootObject = 11AA00000000000000000001;
+}
