@@ -8,8 +8,8 @@ permissions:
   contents: read
 jobs:
   iphone:
-    runs-on: macos-26
-    timeout-minutes: 360
+    runs-on: macos-26-intel
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
